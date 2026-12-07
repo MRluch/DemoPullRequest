@@ -1,2 +1,6 @@
-class Main {
+fun funA(){
+    println("A")
+}
+fun main() {
+    funA()
 }
