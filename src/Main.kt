@@ -9,4 +9,5 @@ fun funB(){
 
 fun main() {
     funA()
+    funB()
 }
