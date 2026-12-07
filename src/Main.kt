@@ -6,7 +6,7 @@ fun funA(){
 }
 
 fun funB(){
-    println("Bebebebebe")
+    println("Be-be-be-be-be")
 }
 
 
